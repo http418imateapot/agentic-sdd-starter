@@ -95,7 +95,7 @@ if [[ "$ready" -eq 1 && "${#errors[@]}" -eq 0 ]]; then
     grep -Eq '^- Gate: ready-for-human[[:space:]]*$' "$evidence" ||
         add_error "test-evidence.md must contain exactly '- Gate: ready-for-human'."
 
-    if grep -Eqi '\b(TBD|TODO)\b|\{\{[A-Z0-9_]+\}\}' "$requirements" "$sdd" "$plan" "$evidence"; then
+    if grep -Eqi '(^|[^[:alnum:]_])(TBD|TODO)($|[^[:alnum:]_])|\{\{[A-Z0-9_]+\}\}' "$requirements" "$sdd" "$plan" "$evidence"; then
         add_error "Required documents still contain TBD, TODO, or template placeholders."
     fi
     if grep -Eq '^- \[ \] AC-[0-9]+:' "$requirements"; then
