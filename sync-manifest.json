@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "documentation": {
+    "repository": "http418imateapot/agentic-sdd-playbook",
+    "ref": "main",
+    "raw_base_url": "https://raw.githubusercontent.com/http418imateapot/agentic-sdd-playbook/main"
+  },
+  "mappings": [
+    {
+      "kind": "rule",
+      "starter": ".github/PULL_REQUEST_TEMPLATE.md",
+      "documentation": "work-notes/local-sdd-claude-codex-copilot.md"
+    },
+    {
+      "kind": "rule",
+      "starter": ".github/copilot-instructions.md",
+      "documentation": "tools/README.md"
+    },
+    {
+      "kind": "rule",
+      "starter": "AGENTS.md",
+      "documentation": "foundations/agentic-sdd.md"
+    },
+    {
+      "kind": "rule",
+      "starter": "CLAUDE.md",
+      "documentation": "tools/README.md"
+    },
+    {
+      "kind": "rule",
+      "starter": "docs/agent-operating-contract.md",
+      "documentation": "foundations/agentic-sdd.md"
+    },
+    {
+      "kind": "rule",
+      "starter": "docs/workflow.md",
+      "documentation": "workflows/README.md"
+    },
+    {
+      "kind": "rule",
+      "starter": "specs/README.md",
+      "documentation": "playbooks/README.md"
+    },
+    {
+      "kind": "template",
+      "starter": "templates/implementation-plan.md",
+      "documentation": "playbooks/README.md"
+    },
+    {
+      "kind": "template",
+      "starter": "templates/requirements.md",
+      "documentation": "foundations/agentic-sdd.md"
+    },
+    {
+      "kind": "template",
+      "starter": "templates/sdd.md",
+      "documentation": "foundations/agentic-sdd.md"
+    },
+    {
+      "kind": "template",
+      "starter": "templates/test-evidence.md",
+      "documentation": "work-notes/local-sdd-claude-codex-copilot.md"
+    }
+  ]
+}
